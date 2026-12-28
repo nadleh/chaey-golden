@@ -1,0 +1,225 @@
+{
+ "pages": [
+  {
+   "u": "austin-houston.html",
+   "status": 200,
+   "bad": []
+  },
+  {
+   "u": "austin-houston/capitol.html",
+   "status": 200,
+   "bad": []
+  },
+  {
+   "u": "austin-houston/houston.html",
+   "status": 200,
+   "bad": []
+  },
+  {
+   "u": "austin-houston/lunch.html",
+   "status": 200,
+   "bad": []
+  },
+  {
+   "u": "austin-houston/casaema.html",
+   "status": 200,
+   "bad": []
+  },
+  {
+   "u": "austin-houston/nasa.html",
+   "status": 200,
+   "bad": []
+  }
+ ],
+ "res": [
+  {
+   "h": "https://www.google.com/maps/search/?api=1&query=Casaema+5307+N+Main+St,Houston+TX",
+   "from": [
+    "austin-houston/casaema.html: 지도"
+   ],
+   "n": 12,
+   "status": 200,
+   "final": "https://www.google.com/maps/search/?api=1&query=Casaema+5307+N+Main+St,Houston+TX",
+   "title": "CasaEma, Greater Heights - Explore in Google Maps",
+   "text": "  CasaEma  Your location  Upgrade to a smarter Google Maps Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get notified about delays & disruptions Continue Go back to web"
+  },
+  {
+   "h": "https://www.google.com/maps/dir/?api=1&origin=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX&destination=McAllen+TX&travelmode=driving",
+   "from": [
+    "austin-houston.html: 14:00 매캘런으로 출발약 5시간 30분, 20시쯤 도착. 눌러서 길 ",
+    "austin-houston/nasa.html: 이 구간 길 안내"
+   ],
+   "n": 2,
+   "status": 200,
+   "final": "https://www.google.com/maps/dir/?api=1&origin=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX&destination=McAllen+TX&travelmode=driving",
+   "title": "Get directions - 1601 E NASA Pkwy to Texas - Google Maps",
+   "text": " Find a place   Space Center Houston, 1601 E NASA Pkwy, Houston, TX 77058 McAllen, Texas   5h 38m   6 days  1 day Your location  Ready to go? Start your route on the app Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get notified about delays & disruptions Continue Go b"
+  },
+  {
+   "h": "https://www.google.com/maps/dir/?api=1&origin=Texas+State+Capitol+1100+Congress+Ave,Austin+TX&destination=Terry+Black%27s+Barbecue+1003+Barton+Springs+Rd,Austin+TX&travelmode=driving",
+   "from": [
+    "austin-houston/capitol.html: 이 구간 길 안내"
+   ],
+   "n": 6,
+   "status": 200,
+   "final": "https://www.google.com/maps/dir/?api=1&origin=Texas+State+Capitol+1100+Congress+Ave,Austin+TX&destination=Terry+Black%27s+Barbecue+1003+Barton+Springs+Rd,Austin+TX&travelmode=driving",
+   "title": "Get directions - 1100 Congress Ave. to 1003 Barton Springs Rd - Google Maps",
+   "text": " Find a place   Texas Capitol, 1100 Congress Ave., Austin, TX 78701 Terry Black's Barbecue, 1003 Barton Springs Rd, Austin, TX 78704   9 min  26 min  36 min  9 min Your location  Ready to go? Start your route on the app Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get"
+  },
+  {
+   "h": "https://www.google.com/maps/dir/?api=1&origin=Terry+Black%27s+Barbecue+1003+Barton+Springs+Rd,Austin+TX&destination=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX&travelmode=driving",
+   "from": [
+    "austin-houston/lunch.html: 이 구간 길 안내"
+   ],
+   "n": 11,
+   "status": 200,
+   "final": "https://www.google.com/maps/dir/?api=1&origin=Terry+Black%27s+Barbecue+1003+Barton+Springs+Rd,Austin+TX&destination=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX&travelmode=driving",
+   "title": "Get directions - 1003 Barton Springs Rd to 1601 E NASA Pkwy - Google Maps",
+   "text": " Find a place   Terry Black's Barbecue, 1003 Barton Springs Rd, Austin, TX 78704 Space Center Houston, 1601 E NASA Pkwy, Houston, TX 77058   3h 15m   3 days  18 hr Your location  Ready to go? Start your route on the app Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get"
+  },
+  {
+   "h": "https://www.google.com/maps/dir/?api=1&origin=Houston+Street+Garage+111+College+St,San+Antonio+TX&destination=Texas+State+Capitol+1100+Congress+Ave,Austin+TX&travelmode=driving",
+   "from": [
+    "austin-houston.html: 10:15 샌안토니오 출발약 1시간 30분, 11:45 도착. 눌러서 길"
+   ],
+   "n": 1,
+   "status": 200,
+   "final": "https://www.google.com/maps/dir/?api=1&origin=Houston+Street+Garage+111+College+St,San+Antonio+TX&destination=Texas+State+Capitol+1100+Congress+Ave,Austin+TX&travelmode=driving",
+   "title": "Get directions - 111 College St to 1100 Congress Ave. - Google Maps",
+   "text": " Find a place   Houston Street Garage, 111 College St, San Antonio, TX 78205 Texas Capitol, 1100 Congress Ave., Austin, TX 78701   1h 40m  2h 21m  1 day  7 hr Your location  Ready to go? Start your route on the app Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get noti"
+  },
+  {
+   "h": "https://www.google.com/maps/dir/?api=1&origin=Casaema+5307+N+Main+St,Houston+TX&destination=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX&travelmode=driving",
+   "from": [
+    "austin-houston/casaema.html: 이 구간 길 안내"
+   ],
+   "n": 15,
+   "status": 200,
+   "final": "https://www.google.com/maps/dir/?api=1&origin=Casaema+5307+N+Main+St,Houston+TX&destination=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX&travelmode=driving",
+   "title": "Get directions - 5307 N Main St Ste 100 to 1601 E NASA Pkwy - Google Maps",
+   "text": " Find a place   CasaEma, 5307 N Main St Ste 100, Houston, TX 77009 Space Center Houston, 1601 E NASA Pkwy, Houston, TX 77058   42 min   10 hr  2h 30m Your location  Ready to go? Start your route on the app Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get notified abou"
+  },
+  {
+   "h": "https://www.google.com/maps/search/?api=1&query=Terry+Black%27s+Barbecue+1003+Barton+Springs+Rd,Austin+TX",
+   "from": [
+    "austin-houston/lunch.html: 지도"
+   ],
+   "n": 9,
+   "status": 200,
+   "final": "https://www.google.com/maps/search/?api=1&query=Terry+Black%27s+Barbecue+1003+Barton+Springs+Rd,Austin+TX",
+   "title": "Terry Black's Barbecue, Bouldin Creek - Explore in Google Maps",
+   "text": "  Terry Black's Barbecue  Your location  Upgrade to a smarter Google Maps Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get notified about delays & disruptions Continue Go back to web"
+  },
+  {
+   "h": "https://www.google.com/maps/search/?api=1&query=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX",
+   "from": [
+    "austin-houston/houston.html: 우주센터 지도",
+    "austin-houston/nasa.html: 지도"
+   ],
+   "n": 7,
+   "status": 200,
+   "final": "https://www.google.com/maps/search/?api=1&query=Space+Center+Houston+1601+NASA+Pkwy,Houston+TX",
+   "title": "Space Center Houston, Clear Lake - Explore in Google Maps",
+   "text": "  Space Center Houston  Your location  Upgrade to a smarter Google Maps Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get notified about delays & disruptions Continue Go back to web"
+  },
+  {
+   "h": "https://www.google.com/maps/search/?api=1&query=Texas+State+Capitol+1100+Congress+Ave,Austin+TX",
+   "from": [
+    "austin-houston/capitol.html: 지도"
+   ],
+   "n": 3,
+   "status": 200,
+   "final": "https://www.google.com/maps/search/?api=1&query=Texas+State+Capitol+1100+Congress+Ave,Austin+TX",
+   "title": "Texas Capitol, Downtown Austin - Explore in Google Maps",
+   "text": "  Texas Capitol  Your location  Upgrade to a smarter Google Maps Real-time.Get turn-by-turn navigation & live traffic data Faster.See arrival times & find the best route Personalized.Get notified about delays & disruptions Continue Go back to web"
+  },
+  {
+   "h": "https://tspb.texas.gov/plan/hours/hours.html",
+   "from": [
+    "austin-houston/capitol.html: 운영 시간"
+   ],
+   "n": 4,
+   "status": 200,
+   "final": "https://tspb.texas.gov/plan/hours/hours.html",
+   "title": "SPB - Hours and Contact Information",
+   "text": "Skip to main content Skip to footer content Go to Sitemap SPB Menu Home Hours and Contact Hours and Contact Information On this page Capitol and Extension Capitol Visitors Center Visitors Parking Garage Governor's Mansion Bullock Museum State Cemetery State Preservation Board Customer Feedback Texas Capitol and Extension Hours: Monday through Frida"
+  },
+  {
+   "h": "https://www.austintexas.gov/paidparking",
+   "from": [
+    "austin-houston/capitol.html: 시내 주차 안내"
+   ],
+   "n": 5,
+   "status": 200,
+   "final": "https://www.austintexas.gov/transportation-public-works/paid-parking",
+   "title": "Paid Parking | Austin Transportation and Public Works | AustinTexas.gov",
+   "text": "Skip to main content English Menu Search Austin Transportation and Public Works Browse this department: -Select- Programs Paid Parking Paid Parking The City of Austin manages on-street parking to improve access to businesses, residences, and destinations while supporting safe and efficient use of the curb. Jump to: Parking Enforcement On-Street Pai"
+  },
+  {
+   "h": "https://spacecenter.org/hours/?hours_month=2027-01",
+   "from": [
+    "austin-houston/houston.html: 1월 운영 달력"
+   ],
+   "n": 8,
+   "status": 200,
+   "final": "https://spacecenter.org/hours/?hours_month=2027-01",
+   "title": "Hours of Operation - Space Center Houston",
+   "text": "Skip to content MEMBERSHIP GET TICKETS About Visit Education Support Us Search Operating Hours Home » Hours of Operation TODAY Monday, December 28 Open 9 a.m. – 5 p.m. Tonight Galaxy Lights 6 – 10 p.m. Get tickets Previous month, December 2026 January 2027 Next month, February 2027 Oct Nov Dec December 2026 Jan January 2027 Feb February 2027 Mar Ma"
+  },
+  {
+   "h": "https://spacecenter.org/exhibits-and-experiences/nasa-tram-tour/",
+   "from": [
+    "austin-houston/nasa.html: 트램 투어 안내"
+   ],
+   "n": 17,
+   "status": 200,
+   "final": "https://spacecenter.org/exhibits-and-experiences/nasa-tram-tour/",
+   "title": "NASA Tram Tours - Space Center Houston",
+   "text": "Skip to content MEMBERSHIP GET TICKETS About Visit Education Support Us Search NASA Tram Tours Home » Exhibits and Experiences » NASA Tram Tours Add NASA Tram Tours to your visit – these tours are the only way to visit NASA Johnson Space Center (JSC) and get an up-close look at the work fueling the future of human space travel. Located on 1,600 acr"
+  },
+  {
+   "h": "https://tickets.spacecenter.org/WebStore/LandingPage?CG=admissioncg&C=admissionc",
+   "from": [
+    "austin-houston/nasa.html: 우주센터 입장권 사기"
+   ],
+   "n": 16,
+   "status": 403,
+   "final": "https://tickets.spacecenter.org/WebStore/LandingPage?CG=admissioncg&C=admissionc",
+   "title": "Just a moment...",
+   "text": "tickets.spacecenter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a713f7f94e3d6a41 Performance and Security by Cloudflare Privacy"
+  },
+  {
+   "h": "https://www.terryblacksbbq.com/austin",
+   "from": [
+    "austin-houston/lunch.html: 홈페이지"
+   ],
+   "n": 10,
+   "status": 200,
+   "final": "https://terryblacksbbq.com/austin",
+   "title": "Terry Black's Barbecue Austin, TX | Central Texas BBQ",
+   "text": "AUSTIN'S HOME FOR LEGENDARY CENTRAL TEXAS BBQ 1003 BARTON SPRINGS RD • AUSTIN, TX ORDER ONLINE OUR STORY The Terry Black's BBQ Story Born and raised in Lockhart, Texas - the barbecue capital of Texas, and perhaps the world - our dad Terry Black passed down generations of barbecue wisdom from his experience in the Lockhart BBQ scene. We opened Terry Black’s to honor that hard-earned family know-how and to bring delicious Central Texas flavors to you with our own unique style. BEEF RIBS BRISKET SAUSAGE PORK RIBS TURKEY BEEF RIBS BRISKET SAUSAGE PORK RIBS TURKEY SERVED HOT AND READY AUSTIN MENU = Gluten free = Dairy free = Vegetarian MEATS Sliced Brisket $39.99/lb Beef Ribs $40.99/lb Pork Ribs $32.99/lb Turkey $32.99/lb Original Sausage $30.99/lb Jalapeno Cheese Sausage $30.99/lb Chopped Beef $33.99/lb FAMILY PACKS Family Packs do not include Beef Ribs 6 lbs of meat, 5 quarts of sides (serves 10-12 people) Large Family Pack $308.00 3 lbs of meat, 5 pints of sides (serves 5-6 people) Small Family Pack $154.50 SANDWICH COMBOS Chips and a Regular Drink Sliced Brisket Sandwich Combo $24.25 Chips and a Regular Drink Chopped Beef Sandwich Combo $21.25 Chips and a Regular Drink Turkey Sandwich Combo $21.25 Chips and a Regular Drink Sausage Sandwich Combo $21.25 SANDWICHES Sliced Brisket Sandwich $20.00 Chopped Beef Sandwich $17.00 Turkey Sandwich $17.00 Sausage Sandwich $17.00 SIDES Single $4.50 Pint $9.50 Quart $18.00 Gallon $47.00 Mac and Cheese Pinto Beans Green Beans Mexican Rice Cream Corn Potato Salad Cole Slaw DESSERTS Single $4.75 Pint $10.00 Quart $19.00 Gallon $50.00 Banana Pudding Peach Cobbler Chocolate Pudding Mini Pecan Pie $4.75/ea DRINKS Teas & Fountain Drinks Regular $3.98 Large $4.75 Gallon Tea $10.00 Bottled Drinks $4.25 Beer Pricing Varies Wine Pricing Varies CHILLED MEATS First come, first served when available (Online) Whole Chilled Brisket $175.00 Whole Rack of Chilled Beef Ribs $185.00 Whole Chilled Turkey Breast $115.00 Whole Rack of Chilled Pork Spare Ribs $80.00 REHEATING INSTRUCTIONS PLAN YOUR VISIT Planning Your Visit to Terry Black’s Barbecue Austin Neighborhood & Parking: Located at 1003 Barton Springs Rd, Austin, TX 78704, steps from Zilker Park, Lady Bird Lake, and Downtown Austin. Free onsite guest parking is available while you dine. Hours & Wait Times: Open 7 days a week for lunch and dinner, Sun to Thu 10:30 AM to 9:30 PM and Fri to Sat 10:30 AM to 10:00 PM, closed only Thanksgiving, Christmas Day, and Dec 26. Our 24/7 pit house "
+  },
+  {
+   "h": "https://casaemahtx.com/visitcasaema",
+   "from": [
+    "austin-houston/casaema.html: 방문 안내"
+   ],
+   "n": 13,
+   "status": 200,
+   "final": "https://casaemahtx.com/visitcasaema",
+   "title": "Visit CASAEMA — CASAEMA HTX",
+   "text": "Skip to Content Open Menu CASAEMA PAN DULCE, COFFEE BAR, BREAKFAST & LUNCH 5307 N. Main St. #100 Houston, TX 77009 HOURS OF OPERATION Tuesday- Friday 7am-3pm (Full menu service starts at 10am) Sat-sun 8am-3pm (Full menu service starts at 8am) CASAEMAHTX FOLLOW"
+  },
+  {
+   "h": "https://casaemahtx.com/parking",
+   "from": [
+    "austin-houston/casaema.html: 주차와 예약"
+   ],
+   "n": 14,
+   "status": 200,
+   "final": "https://casaemahtx.com/parking",
+   "title": "Where to park — CASAEMA HTX",
+   "text": "Skip to Content Open Menu WHERE TO PARK & FAQS How many parking spots are there? Where else can I park if those spots are taken? Weekend parking Do you take reservations? Do you sell gift cards? CASAEMAHTX FOLLOW"
+  }
+ ]
+}
