@@ -24,8 +24,10 @@
 .sa-overview .trip-start{padding-top:26px}
 .sa-overview .trip-intro .kicker{color:var(--time);display:block;margin-bottom:7px}
 .sa-overview .trip-intro p{color:var(--soft);margin-top:8px;font-size:14px}
-.sa-overview .quick-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.sa-overview .quick-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:16px}
 .sa-overview .quick-links a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-decoration:none;display:flex;flex-direction:column;min-height:70px;justify-content:center;box-shadow:var(--lift)}
+.sa-overview .quick-links a.rent-quick{border-color:#17695f;background:light-dark(#e9f6ee,#21483e)}
+.sa-overview .quick-links .rent-quick strong{color:light-dark(#17695f,#a1e5d4)}
 .sa-overview .quick-links strong{font-size:20px;color:var(--time);line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums}
 .sa-overview .quick-links span{font-size:13px;font-weight:800;margin-top:5px}
 .sa-overview .section-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px;padding-bottom:11px;border-bottom:2px solid var(--line)}
@@ -54,6 +56,7 @@
 @media(hover:hover){.sa-overview .pl:hover,.sa-overview .row:hover,.sa-overview .quick-links a:hover{transform:translateY(-2px);box-shadow:0 10px 24px #5b24381b}}
 @media(max-width:600px){
  .sa-overview .quick-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sa-overview .quick-links a.rent-quick{grid-column:1/-1}
  .sa-overview .day{grid-template-columns:1fr}
  .sa-overview .day .pl{display:grid;grid-template-columns:clamp(105px,33vw,156px) minmax(0,1fr);min-height:120px}
  .sa-overview .day .pl .t{height:100%;min-height:120px;width:100%;border-radius:0}
@@ -86,7 +89,7 @@
 <main>
 <section class="in trip-start" aria-label="여행 일정 바로가기">
   <div class="trip-intro"><span class="kicker">SAN ANTONIO · FIELD GUIDE</span><h2>오늘은 어디로 갈까?</h2><p>장소 카드를 누르면 상세 정보와 길 안내를 볼 수 있어요.</p></div>
-  <div class="quick-links"><a href="#day1"><strong>12.31</strong><span>첫날 일정</span></a><a href="#day2"><strong>01.01</strong><span>둘째 날 아침</span></a><a href="#map"><strong>MAP</strong><span>한눈에 보는 위치</span></a><a href="sanantonio/parking.html"><strong>P</strong><span>주차·도로 통제</span></a></div>
+  <div class="quick-links"><a href="#day1"><strong>12.31</strong><span>첫날 일정</span></a><a href="#day2"><strong>01.01</strong><span>둘째 날 아침</span></a><a href="#map"><strong>MAP</strong><span>한눈에 보는 위치</span></a><a href="sanantonio/parking.html"><strong>P</strong><span>주차·도로 통제</span></a><a class="rent-quick" href="rental-car.html"><strong>CAR</strong><span>렌터카 견적 비교</span></a></div>
 </section>
 <section class="in itinerary" id="day1"><div class="section-heading"><span class="day-label">DAY 01</span><h2>첫날, 12월 31일</h2><span class="day-hint">목요일 · 새해 전야</span></div><a class="row" href="https://www.google.com/maps/dir/?api=1&amp;origin=McAllen+TX&amp;destination=Historic+Market+Square,San+Antonio+TX&amp;travelmode=driving"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30l4-10q1-3 4-3h18q3 0 5 3l4 7q4 1 4 5v4H4v-3z" fill="#c8402b"/><path d="M13 27l2-6h8v6zM26 21h6l4 6H26z" fill="#ffe3b0"/><circle cx="14" cy="36" r="5" fill="#3a1c2e"/><circle cx="35" cy="36" r="5" fill="#3a1c2e"/></svg><span><b>12:00 매캘런 출발</b><span>약 3시간 30분, 15:45 도착. 눌러서 길 안내</span></span></a><div class="day"><a class="pl" href="sanantonio/market.html"><img class="t" src="sanantonio/market-1.jpg" alt="Historic Market Square 현수막과 색색의 종이 장식"><span class="x"><time>15:45</time><b>히스토릭 마켓 스퀘어</b><small>무료, 평소 18시까지</small></span></a><a class="pl" href="sanantonio/river.html"><img class="t" src="sanantonio/river-a.jpg" alt="돌다리 앞을 지나는 고 리오 유람선"><span class="x"><time>18:00</time><b>저녁과 리버워크</b><small>저녁식사 18:00 · 크루즈 20:15</small></span></a><a class="pl" href="sanantonio/fireworks.html"><img class="t" src="sanantonio/fw-a.jpg" alt="타워 오브 디 아메리카스 옆으로 터지는 불꽃"><span class="x"><time>22:30</time><b>헤미스페어 새해 불꽃놀이</b><small><span class="event">00:00</span> 무료 · 자정에 발사</small></span></a></div></section>
 <section class="in itinerary" id="day2"><div class="section-heading"><span class="day-label">DAY 02</span><h2>둘째 날 아침, 1월 1일</h2><span class="day-hint">금요일 · 새해 첫날</span></div><div class="day"><a class="pl" href="sanantonio/bakery.html"><img class="t" src="sanantonio/lp-a.jpg" alt="빨간 간판이 걸린 La Panadería 입구"><span class="x"><time>07:45</time><b>La Panadería에서 아침</b><small>주차 07:45, 빵집 08:00</small></span></a><a class="pl" href="sanantonio/alamo.html"><div class="t art ov"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 41V21h9v-4h4q0-9 6-9t6 9h4v4h9v20z" fill="#e2a25a"/><path d="M20 41V30q4-6 8 0v11z" fill="#5b2438"/><path d="M10 27h4v6h-4zM34 27h4v6h-4zM22 17h4v5h-4z" fill="#5b2438"/></svg><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/The_Alamo_front_view.JPG/960px-The_Alamo_front_view.JPG" alt="알라모 교회 정면" onerror="if(this.dataset.r)this.remove();else{this.dataset.r=1;this.src=this.src.replace('//thumb.','//upload.')}"></div><span class="x"><time>09:00</time><b>알라모</b><small><span class="reservation">예약 필요</span> 무료 · 9시</small></span></a></div><a class="row" href="https://www.google.com/maps/dir/?api=1&amp;origin=Houston+Street+Garage+111+College+St,San+Antonio+TX&amp;destination=Austin+TX&amp;travelmode=driving"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30l4-10q1-3 4-3h18q3 0 5 3l4 7q4 1 4 5v4H4v-3z" fill="#c8402b"/><path d="M13 27l2-6h8v6zM26 21h6l4 6H26z" fill="#ffe3b0"/><circle cx="14" cy="36" r="5" fill="#3a1c2e"/><circle cx="35" cy="36" r="5" fill="#3a1c2e"/></svg><span><b>10:15 오스틴으로 출발</b><span>약 1시간 30분, 11:45 도착. 눌러서 길 안내</span></span></a></section>
